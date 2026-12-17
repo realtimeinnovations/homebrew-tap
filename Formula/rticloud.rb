@@ -5,13 +5,13 @@
 class Rticloud < Formula
   desc "Command-line interface for RTI Connext Cloud"
   homepage "https://github.com/realtimeinnovations/connext-cloud-cli"
-  version "0.5.2"
+  version "0.6.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/realtimeinnovations/connext-cloud-cli/releases/download/v0.5.2/connext-cloud-cli_darwin_amd64.tar.gz"
-      sha256 "8a73305d5713a10812a415114b35702a0fd9bc862c40b6edb79c1482a3ef9db9"
+      url "https://github.com/realtimeinnovations/connext-cloud-cli/releases/download/v0.6.0/connext-cloud-cli_darwin_amd64.tar.gz"
+      sha256 "0dae7621225bb65c90667a4acb78c59c6f0fe6d33d06db8c9635d6e7712c15be"
 
       define_method(:install) do
         bin.install "rticloud"
@@ -19,8 +19,8 @@ class Rticloud < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/realtimeinnovations/connext-cloud-cli/releases/download/v0.5.2/connext-cloud-cli_darwin_arm64.tar.gz"
-      sha256 "8979cc93713ffca5ca8bfce082482cccae095452eec59eb9da1b05857303db0e"
+      url "https://github.com/realtimeinnovations/connext-cloud-cli/releases/download/v0.6.0/connext-cloud-cli_darwin_arm64.tar.gz"
+      sha256 "d5d96d2fae31baa23d5a0c5e4be57a7e0c7600dee1ce681fbed9d3e105e73526"
 
       define_method(:install) do
         bin.install "rticloud"
@@ -31,16 +31,16 @@ class Rticloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/realtimeinnovations/connext-cloud-cli/releases/download/v0.5.2/connext-cloud-cli_linux_amd64.tar.gz"
-      sha256 "1508f0bbb0b22b65eb5b0af36d52682eadc2d2695a87e10979596872e9200c0d"
+      url "https://github.com/realtimeinnovations/connext-cloud-cli/releases/download/v0.6.0/connext-cloud-cli_linux_amd64.tar.gz"
+      sha256 "61e43b3f94eba415c03b5279f0311ea333b4628d3b8dfb28364f37e5e2c7a0fd"
       define_method(:install) do
         bin.install "rticloud"
         generate_completions_from_executable(bin/"rticloud", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/realtimeinnovations/connext-cloud-cli/releases/download/v0.5.2/connext-cloud-cli_linux_arm64.tar.gz"
-      sha256 "b483cd2ba26ed391ae42fdf50f8b2e635d4e9014e662a0395365547ed835b6b7"
+      url "https://github.com/realtimeinnovations/connext-cloud-cli/releases/download/v0.6.0/connext-cloud-cli_linux_arm64.tar.gz"
+      sha256 "73ba56a79752c71b4c558d966dfab166808f6fdb783723055b1769f92d859226"
       define_method(:install) do
         bin.install "rticloud"
         generate_completions_from_executable(bin/"rticloud", "completion")
